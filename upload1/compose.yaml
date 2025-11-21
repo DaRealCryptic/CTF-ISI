@@ -1,0 +1,10 @@
+services:
+  web:
+    build: .
+    ports:
+      - "5007:80"
+    deploy:
+      resources:
+        limits:
+          cpus: "0.5"
+          memory: "256M"
